@@ -1,14 +1,10 @@
 import React from "react";
 import { useParams, useNavigate } from "react-router-dom";
-
 import shortcasesData from "../../data/shortcases";
-import { broken } from "../../data/cloudinary";
-
+import broken from "../../asserts/break.gif";
 import ChapterTools from "../ChapterTools/ChapterTools";
 import ChapterNavigation from "../ChapterTools/ChapterNavigation";
-
 import { getChapterSections } from "../../data/chapterSections";
-
 import "./CaseChapter.css";
 
 

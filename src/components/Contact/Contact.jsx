@@ -1,7 +1,6 @@
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
-
-import { contact } from "../../data/cloudinary";
+import contact from "../../asserts/contact.gif";
 import "./Contact.css";
 
 const Contact = () => {

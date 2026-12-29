@@ -3,7 +3,7 @@ import { useParams, useNavigate } from "react-router-dom";
 import ChapterTools from "../ChapterTools/ChapterTools";
 import ChapterNavigation from "../ChapterTools/ChapterNavigation";
 import testimonialsData from "../../data/testimonials";
-import { broken } from "../../data/cloudinary";
+import broken from "../../asserts/break.gif";
 import { getChapterSections } from "../../data/chapterSections";
 import "./CaseChapter.css";
 

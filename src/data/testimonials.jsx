@@ -1,4 +1,12 @@
-import { Appendix, chesttube, Graham, jabuolays, Stoma, Hernia, circumcision, slinewater, upperendoscopy } from '../data/cloudinary';
+import chesttube from "../asserts/icd.png";
+import Appendix from "../asserts/appendix.png";
+import Stoma from "../asserts/stoma.png";
+import slinewater from "../asserts/water.png";
+import Graham from "../asserts/graham.jpeg";
+import Hernia from "../asserts/hernia.jpeg";
+import circumcision from "../asserts/circumcision.jpeg";
+import jabuolays from "../asserts/jabuolays.jpeg";
+import upperendoscopy from "../asserts/upper_gi.png";
 
 const testimonials = [
     {

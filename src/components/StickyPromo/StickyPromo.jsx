@@ -1,5 +1,5 @@
 import React from "react";
-import { book } from "../../data/cloudinary";
+import book from "../../asserts/book.png";
 import "./StickyPromo.css";
 
 const StickyPromo = () => {

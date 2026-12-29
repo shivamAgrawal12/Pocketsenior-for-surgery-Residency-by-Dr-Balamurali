@@ -1,5 +1,5 @@
 import React from "react";
-import { chap } from "../../data/cloudinary";
+import chap from "../../asserts/chapter.png";
 import "./Chapter.css";
 
 const Chapters = () => {
@@ -28,11 +28,6 @@ const Chapters = () => {
           <span className="chapters-label">
             SURGICAL RESIDENCY GUIDE
           </span>
-
-          {/* <h3>
-            Practical Knowledge for
-            <span> Surgical Training</span>
-          </h3> */}
 
           <p>
             This guide presents a curated collection of fundamental

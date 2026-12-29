@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { FaInstagram } from "react-icons/fa";
-import { logo } from "../../data/cloudinary";
+import logo from "../../asserts/newlogo.png";
 import testimonialsData from "../../data/testimonials";
 import longcasestudyData from "../../data/longcases";
 import shortcasestudyData from "../../data/shortcases";

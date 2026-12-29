@@ -1,4 +1,11 @@
-import { carcinoma, thyroid, jaundice, stomach, rectum, fossa, pseudocyst } from "../data/cloudinary";
+import carcinoma from "../asserts/breast.png";
+import thyroid from "../asserts/thyroid.png";
+import jaundice from "../asserts/anatomy.png";
+import stomach from "../asserts/stomach.jpg";
+import rectum from "../asserts/rectum.png";
+import fossa from "../asserts/caecum.png";
+import pseudocyst from "../asserts/pseudocyst.png";
+
 
 const longcasestudy = [
     {

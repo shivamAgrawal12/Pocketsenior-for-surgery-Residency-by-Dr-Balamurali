@@ -1,5 +1,6 @@
 import React from "react";
-import { heroBanner, doctor } from "../../data/cloudinary";
+import doctor from "../../asserts/doctor.png";
+import heroBanner from "../../asserts/hero.mp4";
 import { FaEnvelope, FaInstagram } from "react-icons/fa";
 import "./Hero.css";
 

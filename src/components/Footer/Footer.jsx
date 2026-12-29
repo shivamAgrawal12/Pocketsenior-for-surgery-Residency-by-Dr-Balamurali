@@ -8,7 +8,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <p className="footer-bottom">
-          © 2025-26 Pocket Senior By Balamurali B. All rights reserved. 
+          © 2026-27 Pocket Senior By Balamurali B. All rights reserved. 
         </p>        
       </div>
     </footer>

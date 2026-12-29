@@ -1,4 +1,9 @@
-import { peripheral, Stoma, chesttube, tube, diabetic } from "../data/cloudinary";
+import Stoma from "../asserts/stoma.png";
+import tube from "../asserts/t_tube.png";
+import chesttube from "../asserts/icd.png";
+import peripheral from "../asserts/peripheral.png";
+import diabetic from "../asserts/diabetic.png";
+
 
 const shortcasestudy = [
     {

@@ -1,6 +1,6 @@
 import React from 'react';
-import { aboutPic } from '../../data/cloudinary';
-import { aboutBanner } from '../../data/cloudinary';
+import aboutPic from '../../asserts/profile.png';
+import aboutBanner from '../../asserts/about.png';
 import "./About.css";
 
 const About = () => {

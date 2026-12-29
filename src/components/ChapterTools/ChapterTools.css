@@ -148,10 +148,10 @@
 .sticky-note::before {
   content: "";
   position: absolute;
-  top: -4px;
+  top: -7px;
   left: 50%;
-  width: 100px;
-  height: 42px;
+  width: 200px;
+  height: 40px;
   transform: translateX(-50%) rotate(-3deg);
   background: linear-gradient(
     180deg,
